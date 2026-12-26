@@ -199,7 +199,7 @@ function Projects({ language }) {
 
                 <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
                   <span className="font-mono text-sm tracking-widest text-cyan-300/50">
-                    {isFrench ? "APERÇU DU PROJET" : "PROJECT PREVIEW"}
+                  
                   </span>
                 </div>
 
